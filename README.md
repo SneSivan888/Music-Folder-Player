@@ -2,6 +2,10 @@
 
 Český hudební přehrávač pro Windows x64. Přidej složku nebo přetáhni soubory do okna a můžeš přehrávat rovnou z disku. MusicFolder si pamatuje frontu, rozehranou skladbu i pozici v ní.
 
+**[Stáhnout MusicFolder 1.9.0 pro Windows x64 (ZIP)](https://github.com/SneSivan888/Music-Folder-Player/releases/download/v1.9.0/MusicFolderPlayer_1.9.0_Windows.zip)** · [Poznámky k vydání](https://github.com/SneSivan888/Music-Folder-Player/releases/tag/v1.9.0)
+
+Rozbal archiv a spusť `MusicFolderPlayer.exe`. Při aktualizaci nejdřív zavři předchozí verzi.
+
 ![MusicFolder s otevřeným seznamem oblíbených skladeb](docs/MusicFolderPlayer_1.9.0.png)
 
 ## Funkce
