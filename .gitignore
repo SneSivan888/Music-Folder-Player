@@ -1,0 +1,15 @@
+# Výstupy sestavení a lokální balíčky
+[Bb]in/
+[Oo]bj/
+artifacts/
+.buildtools/
+.package-feed/
+TestResults/
+
+# Generovaná testovací data a nastavení vývojáře
+MusicFolderPlayer.Tests/fixtures/
+MusicFolderPlayer.Tests/*test-results.txt
+.vs/
+*.user
+*.suo
+__pycache__/
