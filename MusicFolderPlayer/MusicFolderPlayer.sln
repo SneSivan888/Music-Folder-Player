@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusicFolderPlayer", "MusicFolderPlayer.csproj", "{A6AF8C33-9BF9-4E75-8C20-A08940AEF5A9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusicFolderPlayer.Tests", "..\MusicFolderPlayer.Tests\MusicFolderPlayer.Tests.csproj", "{219411B8-DDBE-444B-B34E-A73651A1B419}"
+EndProject
+Global
+ GlobalSection(SolutionConfigurationPlatforms) = preSolution
+  Debug|Any CPU = Debug|Any CPU
+  Release|Any CPU = Release|Any CPU
+ EndGlobalSection
+ GlobalSection(ProjectConfigurationPlatforms) = postSolution
+  {A6AF8C33-9BF9-4E75-8C20-A08940AEF5A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {A6AF8C33-9BF9-4E75-8C20-A08940AEF5A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+  {A6AF8C33-9BF9-4E75-8C20-A08940AEF5A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {A6AF8C33-9BF9-4E75-8C20-A08940AEF5A9}.Release|Any CPU.Build.0 = Release|Any CPU
+  {219411B8-DDBE-444B-B34E-A73651A1B419}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {219411B8-DDBE-444B-B34E-A73651A1B419}.Debug|Any CPU.Build.0 = Debug|Any CPU
+  {219411B8-DDBE-444B-B34E-A73651A1B419}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {219411B8-DDBE-444B-B34E-A73651A1B419}.Release|Any CPU.Build.0 = Release|Any CPU
+ EndGlobalSection
+EndGlobal

@@ -1,0 +1,6 @@
+bin/
+obj/
+.package-feed/
+.buildtools/
+artifacts/
+TestResults/
